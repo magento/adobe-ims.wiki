@@ -10,7 +10,6 @@ Adobe IMS Integration was initially developed in the scope of Adobe Stock Integr
 
 | Magento Version  | Development Branch | Release Branch |
 |------------------|--------------------|----------------|
-| 2.4.0            | 1.0.1-develop      | 1.0.1          |
 | 2.4.1            | 2.1.0-develop      | 2.1.0          |
 | 2.4.2            | 2.1.1-develop      | 2.1.1          |
 | 2.4.x            | develop            | N/A            |
